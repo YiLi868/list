@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+.wrap {
+  display: flex;
+}
+.left, .right {
+  flex: 1;
+}
+.left img {
+  width: 100%;
+  height: auto;
+  max-height: 100vh;
+  object-fit: contain;
+  display: block;
+}
+
+/* 顶部导航栏 */
+.topnav {
+  display: flex;
+  gap: 30px;
+  font-size: 32px;        
+  margin: 60px 20px 20px; /* 向下移一些 */
+}
+.topnav a {
+  text-decoration: none;
+  color: black;
+}
+.topnav a.active {
+  text-decoration: underline;
+}
+
+/* 右边整体布局 */
+.right {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  box-sizing: border-box;
+  padding-left: 40px; /* 保持左对齐，稍微缩进 */
+}
+
+/* Clothing 模块 */
+.menu {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  /* 在上下方向居中 */
+  text-align: left;         /* 左对齐 */
+}
+.menu h2 {
+  font-size: 26px;
+  margin-bottom: 30px;
+}
+.menu a {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 22px;
+  color: black;
+  text-decoration: none;
+}
+.menu a:hover {
+  text-decoration: underline;
+}
